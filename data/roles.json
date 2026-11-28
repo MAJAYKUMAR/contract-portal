@@ -1,9 +1,9 @@
 {
- "snapshot": "Nov 27, 2026, 12pm ET",
+ "snapshot": "Nov 28, 2026, 12pm ET",
  "totals": {
-  "live": 94,
-  "expired": 187,
-  "total": 281
+  "live": 90,
+  "expired": 192,
+  "total": 282
  },
  "jobs": [
   {
@@ -5384,6 +5384,25 @@
    "type": "unsure",
    "typeLabel": "Contract — C2C-unsure",
    "url": "https://www.dice.com/job-detail/5b7a5bd9-a1ab-42ff-b2b1-07019c42a907"
+  },
+  {
+   "company": "Pyramid Consulting, Inc.",
+   "desc": "Skills: Python (FastAPI, Flask, Django), Alibaba Cloud (ECS, OSS, RDS, Function Compute, Container Service) and/or AWS (EC2, S3, RDS, Lambda, ECS/EKS), REST APIs, microservices, distributed systems, SQL/NoSQL (PostgreSQL, MySQL, MongoDB, Redis), CI/CD (Jenkins, GitHub Actions, GitLab CI), Docker, Kubernetes, Linux/Unix. Hybrid role with an Austin, TX placement option.",
+   "dur": "6+ months",
+   "exp": "7+ years",
+   "flag": "Pay: $50–$52/hr (at the $50/hr floor). H-1B: not stated — confirm with vendor. C2C: not stated — confirm with vendor. Hybrid in Austin, TX or Santa Clara, CA — Texas placement available. Python/AWS/Docker/Kubernetes role, not ML-specific.",
+   "h1b": false,
+   "id": 282,
+   "loc": "Austin, TX or Santa Clara, CA (Hybrid)",
+   "pay": "$50–$52/hr",
+   "payNum": 52,
+   "posted": "Nov 18, 2026",
+   "postedISO": "2026-11-18",
+   "src": "Dice · Nov 28 refresh",
+   "title": "Python Developer with Alibaba Cloud or AWS",
+   "type": "unsure",
+   "typeLabel": "Contract — C2C-unsure",
+   "url": "https://www.dice.com/job-detail/034ec824-80ba-43bf-adf0-3418e58b33a6"
   }
  ],
  "expired": {
@@ -5565,14 +5584,19 @@
   "163": "Nov 25, 2026, 7:09am CT",
   "261": "Nov 25, 2026, 9:11am CT",
   "262": "Nov 25, 2026, 9:11am CT",
-  "119": "Expired Nov 25, 2026, 11:05am CT — posting removed",
-  "156": "Expired Nov 25, 2026, 11:06am CT — posting removed",
-  "237": "Expired Nov 25, 2026, 11:08am CT — posting removed",
-  "256": "Expired Nov 25, 2026, 11:09am CT — posting removed",
-  "264": "Expired Nov 25, 2026, 11:09am CT — posting removed",
-  "96": "Expired Nov 25, 2026, 1:03pm CT — posting removed",
-  "93": "Expired Nov 26, 2026, 11:03am CT — posting removed",
-  "257": "Expired Nov 26, 2026, 11:07am CT — posting removed",
-  "90": "Nov 27, 2026, 11:03am CT"
+  "119": "Nov 25, 2026, 11:05am CT",
+  "156": "Nov 25, 2026, 11:06am CT",
+  "237": "Nov 25, 2026, 11:08am CT",
+  "256": "Nov 25, 2026, 11:09am CT",
+  "264": "Nov 25, 2026, 11:09am CT",
+  "96": "Nov 25, 2026, 1:03pm CT",
+  "93": "Nov 26, 2026, 11:03am CT",
+  "257": "Nov 26, 2026, 11:07am CT",
+  "90": "Nov 27, 2026, 11:03am CT",
+  "32": "Nov 28, 2026, 11:03am CT",
+  "71": "Nov 28, 2026, 11:03am CT",
+  "122": "Nov 28, 2026, 11:04am CT",
+  "278": "Nov 28, 2026, 11:07am CT",
+  "280": "Nov 28, 2026, 11:07am CT"
  }
 }
