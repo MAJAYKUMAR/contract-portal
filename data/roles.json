@@ -1,9 +1,9 @@
 {
- "snapshot": "Nov 28, 2026, 12pm ET",
+ "snapshot": "Nov 29, 2026, 12pm ET",
  "totals": {
-  "live": 90,
+  "live": 91,
   "expired": 192,
-  "total": 282
+  "total": 283
  },
  "jobs": [
   {
@@ -5403,6 +5403,26 @@
    "type": "unsure",
    "typeLabel": "Contract — C2C-unsure",
    "url": "https://www.dice.com/job-detail/034ec824-80ba-43bf-adf0-3418e58b33a6"
+  },
+  {
+   "id": 283,
+   "priority": 1,
+   "title": "AIML Engineer",
+   "company": "QUANTUM TECHNOLOGIES LLC",
+   "loc": "Remote",
+   "pay": "$84/hr",
+   "payNum": 84,
+   "type": "c2c",
+   "typeLabel": "C2C",
+   "h1b": true,
+   "posted": "Nov 24, 2026",
+   "postedISO": "2026-11-24",
+   "exp": "10+ years",
+   "dur": "10 months",
+   "url": "https://www.dice.com/job-detail/de20f674-a305-4cd9-ae73-1ba7e38ea6b7",
+   "src": "Dice · Nov 29 refresh",
+   "desc": "Skills: Python, SQL, PySpark, Azure Databricks (Spark, Delta Lake, Lakehouse, Databricks Workflows, Agent Bricks), RAG applications, LLM chains, prompt engineering, vector search, embeddings pipelines, model serving, MLflow, Unity Catalog, Azure (ADLS Gen2, Data Factory, DevOps, Key Vault, Entra ID, Monitor, Azure OpenAI), CI/CD, Databricks Asset Bundles. Fully remote, 10-month C2C contract. Work authorization lists H-1B.",
+   "flag": "Pay: $84/hr on C2C. H-1B: listed in work authorization (US-Citizen, H-1B, OPT-EAD, GC-EAD). C2C: confirmed (\"$84/hr. on C2C\", \"C2C/1099 Contract\" — 1099 also offered, C2C available). Fully remote, 10 months, 10+ years. Highest-paying H-1B-listed C2C role in this sweep."
   }
  ],
  "expired": {
