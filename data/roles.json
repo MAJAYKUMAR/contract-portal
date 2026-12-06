@@ -1,9 +1,9 @@
 {
- "snapshot": "Dec 5, 2026, 12pm ET",
+ "snapshot": "Dec 6, 2026, 12pm ET",
  "totals": {
-  "live": 90,
-  "expired": 266,
-  "total": 356
+  "live": 89,
+  "expired": 268,
+  "total": 357
  },
  "jobs": [
   {
@@ -6883,6 +6883,26 @@
    "src": "Dice · Dec 5 refresh",
    "desc": "Skills: .NET/C#, React/Angular, Azure OpenAI, RAG, prompt engineering, Azure SQL, CI/CD. Remote; .NET full-stack focus; experience not stated.",
    "flag": "Pay: not stated — confirm $50+/hr with vendor. H-1B: not stated. C2C: not stated. Remote; .NET full-stack focus; experience not stated."
+  },
+  {
+   "id": 357,
+   "priority": null,
+   "title": "Lead python Developer",
+   "company": "Drunix Solution Inc",
+   "loc": "Remote",
+   "pay": "Pay not stated — confirm $50+/hr with vendor",
+   "payNum": 0,
+   "type": "unsure",
+   "typeLabel": "Contract — check vendor",
+   "h1b": false,
+   "posted": "Dec 4, 2026",
+   "postedISO": "2026-12-04",
+   "exp": "10+ years",
+   "dur": "12 months",
+   "url": "https://www.dice.com/job-detail/43ebd271-6734-4047-895c-2805f283d449",
+   "src": "Dice · Dec 6 refresh",
+   "desc": "Skills: Python, backend full-stack, Vue.js/React, APIs/microservices, AWS/GCP, Terraform, Kubernetes, CI/CD; Agentic AI, RAG, LangGraph, MCP preferred. Remote (U.S.); 12-month contract (contract-to-hire mindset); 10+ years.",
+   "flag": "Pay: not stated — confirm $50+/hr with vendor. H-1B: not stated. C2C: not stated. Remote (U.S.); 12-month contract (contract-to-hire mindset); 10+ years."
   }
  ],
  "expired": {
@@ -7151,6 +7171,8 @@
   "284": "Dec 5, 2026, 11:07am CT",
   "312": "Dec 5, 2026, 11:07am CT",
   "317": "Dec 5, 2026, 11:07am CT",
-  "337": "Dec 5, 2026, 11:08am CT"
+  "337": "Dec 5, 2026, 11:08am CT",
+  "152": "Dec 6, 2026, 11:03am CT",
+  "355": "Dec 6, 2026, 11:06am CT"
  }
 }
