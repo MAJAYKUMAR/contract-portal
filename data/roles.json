@@ -1,9 +1,9 @@
 {
-  "snapshot": "Dec 24, 2026, 12pm ET",
+  "snapshot": "Dec 25, 2026, 12pm ET",
   "totals": {
-    "live": 111,
-    "expired": 434,
-    "total": 545
+    "live": 108,
+    "expired": 439,
+    "total": 547
   },
   "jobs": [
     {
@@ -10663,6 +10663,46 @@
       "src": "Dice · Dec 24 refresh",
       "desc": "Skills: Microsoft Fabric/OneLake/Lakehouse/Warehouse/Delta Lake, PySpark/SQL/Fabric Data Factory/Spark notebooks, Azure AI Foundry/Azure OpenAI/LLMs/AI agents, RAG with Azure AI Search, prompt engineering/evaluation, Python automation/APIs, CI/CD (Azure DevOps/GitHub Actions); life insurance/annuities/actuarial domain a plus. US Remote per description (TELECOMMUTE); contract; 8+ years overall with 2+ years AI/ML; pay and duration not stated.",
       "flag": "Pay: not stated — confirm $50+/hr with vendor. H-1B: not stated — confirm with vendor. C2C: not stated. US Remote; duration not stated; 8+ years."
+    },
+    {
+      "id": 546,
+      "priority": 1,
+      "title": "Data/ML Engineer – vLLM, LLM Inference",
+      "company": "Nityo Infotech Corporation",
+      "loc": "Remote",
+      "pay": "Pay not stated — confirm $50+/hr with vendor",
+      "payNum": 0,
+      "type": "unsure",
+      "typeLabel": "Contract — check vendor",
+      "h1b": false,
+      "posted": "Dec 24, 2026",
+      "postedISO": "2026-12-24",
+      "exp": "5-8 years",
+      "dur": "Not stated",
+      "url": "https://www.dice.com/job-detail/a5a02e03-5820-47ae-b929-822cca0c5efa",
+      "src": "Dice · Dec 25 refresh",
+      "desc": "Skills: distributed LLM inference serving (vLLM/SGLang, Ray/KubeRay, Ray Serve), Kueue GPU workload scheduling, Kubernetes GPU node pools/NVIDIA GPU Operator/MIG, performance optimization (PagedAttention, continuous batching, speculative decoding, tensor/pipeline parallelism), KEDA/HPA autoscaling, Prometheus/Grafana/OpenTelemetry. USA (Remote) per description, TELECOMMUTE; contract; 5-8 years; pay and duration not stated.",
+      "flag": "Pay: not stated — confirm $50+/hr with vendor. H-1B: not stated — confirm with vendor. C2C: not stated. Remote (USA); duration not stated; 5-8 years."
+    },
+    {
+      "id": 547,
+      "priority": null,
+      "title": "Full Stack Python Developer",
+      "company": "Code Beacons Inc",
+      "loc": "Dallas, TX",
+      "pay": "$50–$55/hr",
+      "payNum": 55,
+      "type": "unsure",
+      "typeLabel": "Contract — check vendor",
+      "h1b": false,
+      "posted": "Dec 24, 2026",
+      "postedISO": "2026-12-24",
+      "exp": "5+ years",
+      "dur": "12+ months",
+      "url": "https://www.dice.com/job-detail/0dd1c8e4-6f36-4048-b240-b9cc1374b048",
+      "src": "Dice · Dec 25 refresh",
+      "desc": "Skills: Python backend (Django/FastAPI/Flask), RESTful APIs/microservices, React.js/Angular, JavaScript/TypeScript, SQL/NoSQL (PostgreSQL/MySQL/SQL Server, MongoDB/Redis), AWS/Azure/GCP, Docker/Kubernetes, CI/CD. Dallas, TX (Hybrid) per description; contract, 12+ months; 5+ years software development (3+ Python, 2+ React); $50–$55/hr.",
+      "flag": "Pay: $50–$55/hr. H-1B: not stated — confirm with vendor. C2C: not stated. Dallas, TX hybrid; 12+ months; 5+ years."
     }
   ],
   "expired": {
@@ -11099,6 +11139,11 @@
     "520": "Dec 24, 2026, 11:10am CT",
     "528": "Dec 24, 2026, 11:10am CT",
     "534": "Dec 24, 2026, 11:10am CT",
-    "537": "Dec 24, 2026, 11:11am CT"
+    "537": "Dec 24, 2026, 11:11am CT",
+    "182": "Dec 25, 2026, 11:05am CT",
+    "251": "Dec 25, 2026, 11:06am CT",
+    "324": "Dec 25, 2026, 11:07am CT",
+    "344": "Dec 25, 2026, 11:07am CT",
+    "538": "Dec 25, 2026, 11:10am CT"
   }
 }
