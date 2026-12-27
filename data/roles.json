@@ -1,9 +1,9 @@
 {
-  "snapshot": "Dec 26, 2026, 12pm ET",
+  "snapshot": "Dec 27, 2026, 12pm ET",
   "totals": {
-    "live": 106,
-    "expired": 441,
-    "total": 547
+    "live": 107,
+    "expired": 442,
+    "total": 549
   },
   "jobs": [
     {
@@ -10703,6 +10703,46 @@
       "src": "Dice · Dec 25 refresh",
       "desc": "Skills: Python backend (Django/FastAPI/Flask), RESTful APIs/microservices, React.js/Angular, JavaScript/TypeScript, SQL/NoSQL (PostgreSQL/MySQL/SQL Server, MongoDB/Redis), AWS/Azure/GCP, Docker/Kubernetes, CI/CD. Dallas, TX (Hybrid) per description; contract, 12+ months; 5+ years software development (3+ Python, 2+ React); $50–$55/hr.",
       "flag": "Pay: $50–$55/hr. H-1B: not stated — confirm with vendor. C2C: not stated. Dallas, TX hybrid; 12+ months; 5+ years."
+    },
+    {
+      "id": 548,
+      "priority": null,
+      "title": "Gen AI Engineer(Java/React/Azure)",
+      "company": "Goldenpick Technologies LLC",
+      "loc": "Remote",
+      "pay": "$60–$65/hr",
+      "payNum": 65,
+      "type": "unsure",
+      "typeLabel": "Contract — check vendor",
+      "h1b": false,
+      "posted": "Dec 17, 2026",
+      "postedISO": "2026-12-17",
+      "exp": "10+ years",
+      "dur": "Not stated",
+      "url": "https://www.dice.com/job-detail/59c65eba-3690-40a5-8053-77bf7ac73f49",
+      "src": "Dice · Dec 27 refresh",
+      "desc": "Skills: Agentic AI agents / AI-driven SDLC (AIDLC), React 16+/JavaScript/HTML/CSS, Java/J2EE, Spring (Core/Boot/Batch), REST APIs/microservices, Next.js, SQL/GraphQL, Splunk/Azure KQL/Grafana/Dynatrace, Azure/OpenShift/AKS, GitHub Actions, Docker, PostgreSQL; healthcare Utilization Management/Prior Authorization. Remote (USA) per description, TELECOMMUTE; contract; 10+ years software development; $60–$65/hr; duration not stated.",
+      "flag": "Pay: $60–$65/hr. H-1B: not stated — confirm with vendor. C2C: not stated. Remote (USA); duration not stated; 10+ years."
+    },
+    {
+      "id": 549,
+      "priority": null,
+      "title": "Need Capital One Candidates - Data Engineer || Remote",
+      "company": "Bright Sol",
+      "loc": "Remote",
+      "pay": "Pay not stated — confirm $50+/hr with vendor",
+      "payNum": 0,
+      "type": "unsure",
+      "typeLabel": "Contract — check vendor",
+      "h1b": false,
+      "posted": "Dec 27, 2026",
+      "postedISO": "2026-12-27",
+      "exp": "Not stated",
+      "dur": "Not stated",
+      "url": "https://www.dice.com/job-detail/d616bb7f-d1c6-44cc-9024-aea3ddaed289",
+      "src": "Dice · Dec 27 refresh",
+      "desc": "Data Engineer, remote; posting is brief and asks for Capital One candidates with a genuine LinkedIn profile; no skills, experience, or duration stated in the description. Remote (USA), TELECOMMUTE; contract; pay Depends on Experience.",
+      "flag": "Pay: not stated — confirm $50+/hr with vendor. H-1B: not stated — confirm with vendor. C2C: not stated. Remote (USA); duration not stated; experience not stated; Capital One candidates requested."
     }
   ],
   "expired": {
@@ -11146,6 +11186,7 @@
     "344": "Dec 25, 2026, 11:07am CT",
     "538": "Dec 25, 2026, 11:10am CT",
     "259": "Dec 26, 2026, 11:06am CT",
-    "266": "Dec 26, 2026, 11:06am CT"
+    "266": "Dec 26, 2026, 11:06am CT",
+    "189": "Dec 27, 2026, 11:03am CT"
   }
 }
